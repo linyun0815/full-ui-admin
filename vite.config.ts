@@ -1,8 +1,8 @@
 import { dirname, relative, resolve } from 'path'
 import type { ConfigEnv, UserConfig } from 'vite'
 import { loadEnv, normalizePath } from 'vite'
-import { createVitePlugins } from './build/vite'
-import { exclude, include } from './build/vite/optimize'
+import { createVitePlugins } from './build/vite/index.ts'
+import { exclude, include } from './build/vite/optimize.ts'
 // 当前执行node命令时文件夹的地址(工作目录)
 const root = process.cwd()
 
