@@ -384,14 +384,20 @@ export enum DICT_TYPE {
   AI_MCP_CLIENT_NAME = 'ai_mcp_client_name', // AI MCP Client 名字
   AI_REQUEST_LOG_BIZ_TYPE = 'ai_request_log_biz_type', // AI 请求日志业务类型
   AI_REQUEST_LOG_STATUS = 'ai_request_log_status', // AI 请求日志状态
-
-  // ========== AI1 - 人工智能模块（Spring AI 版）  ==========
-  AI1_MODEL_TYPE = 'ai1_model_type', // AI1 模型类型
-  AI1_MCP_TRANSPORT = 'ai1_mcp_transport', // AI1 MCP 传输方式
-  AI1_KNOWLEDGE_DOCUMENT_STATUS = 'ai1_knowledge_document_status', // AI1 知识文档状态
-  AI1_SESSION_MESSAGE_ROLE = 'ai1_session_message_role', // AI1 会话消息角色
-  AI1_SESSION_MESSAGE_STATUS = 'ai1_session_message_status', // AI1 会话消息状态
-  AI1_SKILL_FILE_TYPE = 'ai1_skill_file_type', // AI1 SKILL 文件类型
+  AI_AGENT_CATEGORY = 'ai_agent_category', // AI Agent 分类
+  AI_SESSION_MESSAGE_ROLE = 'ai_session_message_role', // AI 会话消息角色
+  AI_SESSION_MESSAGE_STATUS = 'ai_session_message_status', // AI 会话消息状态
+  AI_SESSION_MESSAGE_PART_TYPE = 'ai_session_message_part_type', // AI 会话消息片段类型
+  AI_KNOWLEDGE_PROCESS_STATUS = 'ai_knowledge_process_status', // AI 知识库文档处理状态
+  AI_KNOWLEDGE_CHUNK_STRATEGY = 'ai_knowledge_chunk_strategy', // AI 知识库文档分段方式
+  AI_KNOWLEDGE_RETRIEVAL_MODE = 'ai_knowledge_retrieval_mode', // AI 知识库检索模式
+  AI_KNOWLEDGE_SEARCH_INDEX_STATUS = 'ai_knowledge_search_index_status', // AI 知识库全文索引状态
+  AI_KNOWLEDGE_FUSION_STRATEGY = 'ai_knowledge_fusion_strategy', // AI 知识库融合策略
+  AI_KNOWLEDGE_PARSE_ENGINE = 'ai_knowledge_parse_engine', // AI 知识库解析引擎
+  AI_KNOWLEDGE_DEDUP_STRATEGY = 'ai_knowledge_dedup_strategy', // AI 知识库去重策略
+  AI_KNOWLEDGE_DEDUP_ACTION = 'ai_knowledge_dedup_action', // AI 知识库冲突动作
+  AI_KNOWLEDGE_CHUNK_SOURCE = 'ai_knowledge_chunk_source', // AI 知识库分段来源
+  AI_KNOWLEDGE_DOCUMENT_SOURCE = 'ai_knowledge_document_source', // AI 知识库文档来源
 
   // ========== IOT - 物联网模块  ==========
   IOT_NET_TYPE = 'iot_net_type', // IOT 联网方式
@@ -496,6 +502,13 @@ export enum DICT_TYPE {
   OA_OFFICIAL_DOC_SEPARATOR_TYPE = 'oa_official_doc_separator_type', // 模板分隔线
   OA_OFFICIAL_DOC_HANDLE_STATUS = 'oa_official_doc_handle_status', // 收文办理状态
   OA_OFFICIAL_DOC_RECEIVE_TYPE = 'oa_official_doc_receive_type', // 收文类型
+
+  // ========== REPORT - 报表模块 ==========
+  REPORT_AJ_DATA_SOURCE_TYPE = 'report_aj_data_source_type', // AJ 报表数据源类型
+  REPORT_AJ_DATA_SET_TYPE = 'report_aj_data_set_type', // AJ 报表数据集类型
+  REPORT_AJ_DATA_SET_TRANSFORM_TYPE = 'report_aj_data_set_transform_type', // AJ 报表数据转换类型
+  REPORT_AJ_REPORT_TYPE = 'report_aj_report_type', // AJ 报表类型
+  REPORT_AJ_SHARE_VALID_DAYS = 'report_aj_share_valid_days', // AJ 报表分享有效期
 
   // ========== IM - 即时通讯模块  ==========
   IM_CONTENT_TYPE = 'im_content_type', // IM 内容类型
