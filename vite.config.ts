@@ -117,6 +117,14 @@ export default ({ command, mode }: ConfigEnv): UserConfig => {
                 priority: 10,
                 includeDependenciesRecursively: false
               },
+              // Monaco 编辑器（SQL 脚本编辑页懒加载）核心约 8MB 源码，压缩后单个 chunk 超过 2000kB 告警阈值；
+              // 按 maxSize 自动再切成多个 chunk，仍随页面异步加载，不影响首屏
+              {
+                name: 'monaco',
+                test: /node_modules[\\/]monaco-editor[\\/]/,
+                priority: 10,
+                maxSize: 4_500_000
+              },
               { name: 'vendor-initial', test: /node_modules[\\/]/, tags: ['$initial'] } // 仅合并入口静态依赖链上的第三方模块，避免 Element Plus 等被拆成大量小文件；路由异步依赖不受影响
             ]
           }
